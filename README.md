@@ -1,7 +1,7 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/your-username/GreenSphere">
+  <a href="https://github.com/Adinarayan20/GreenSphere">
     <img src="./assets/images/icon.png" alt="Logo" width="80" height="80">
   </a>
 
@@ -13,9 +13,9 @@
     <br />
     <a href="#getting-started">Quick Start</a>
     ·
-    <a href="https://github.com/your-username/GreenSphere/issues">Report Bug</a>
+    <a href="https://github.com/Adinarayan20/GreenSphere/issues">Report Bug</a>
     ·
-    <a href="https://github.com/your-username/GreenSphere/issues">Request Feature</a>
+    <a href="https://github.com/Adinarayan20/GreenSphere/issues">Request Feature</a>
   </p>
 </div>
 
@@ -129,7 +129,7 @@ Persistent caching of weather, news, and user data via AsyncStorage — the app 
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/your-username/GreenSphere.git
+   git clone https://github.com/Adinarayan20/GreenSphere.git
    cd GreenSphere
    ```
 2. Install dependencies
@@ -233,7 +233,7 @@ GreenSphere/
 - [ ] IoT sensor integration
 - [ ] On-device crop disease detection (ML)
 
-See the [open issues](https://github.com/your-username/GreenSphere/issues) for a full list of proposed features and known issues.
+See the [open issues](https://github.com/Adinarayan20/GreenSphere/issues) for a full list of proposed features and known issues.
 
 <p align="right">(<a href="#greensphere">back to top</a>)</p>
 
